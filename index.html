@@ -340,6 +340,23 @@
   .sp-cap b { display: block; font-size: 12.5px; line-height: 1.35; }
   .sp-cap small { display: block; font-size: 10.5px; color: #8a8a8a; margin-top: 3px; line-height: 1.4; }
 
+  /* How it cools (new) */
+  .how {
+    background: white; border-radius: 18px; padding: 22px; margin: 0 0 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05); border-left: 4px solid #2f7fa6;
+  }
+  .how-kicker { font-size: 10px; font-weight: 800; letter-spacing: 1.6px; color: #2f7fa6; text-transform: uppercase; }
+  .how h3 { font-size: 16px; margin: 5px 0 6px; letter-spacing: -.2px; }
+  .how-sub { font-size: 13px; color: #666; line-height: 1.5; margin: 0 0 16px; }
+  .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .how-step b {
+    display: inline-grid; place-items: center; width: 26px; height: 26px;
+    border-radius: 50%; background: #eaf4f8; color: #2f7fa6; font-size: 11px; font-weight: 800;
+  }
+  .how-step h4 { font-size: 13.5px; margin: 7px 0 4px; }
+  .how-step p { font-size: 12px; color: #666; line-height: 1.55; }
+  .how-note { font-size: 11px; color: #999; margin-top: 14px; line-height: 1.5; }
+
   details {
     background: white; border-radius: 14px; margin-bottom: 10px;
     box-shadow: 0 1px 8px rgba(0,0,0,0.04); overflow: hidden; transition: box-shadow 0.35s ease;
@@ -665,6 +682,7 @@
     .cert-grid::-webkit-scrollbar { display: none; }
     .cert-card { flex: 0 0 58%; scroll-snap-align: start; }
     .sp-card, .sp-strip.three .sp-card { flex: 0 0 78%; }
+    .how-grid { grid-template-columns: 1fr; gap: 12px; }
     .brief { padding: 18px; }
     .flow-step { grid-template-columns: 1fr; gap: 4px; }
     .shot-grid { grid-template-columns: 1fr; }
@@ -854,16 +872,16 @@
       </div></div></div>
     </article>
 
-    <article class="ing" id="ing-copper" data-tags="mask cream" style="--c:#b0652a;--bg:#f8ede3" aria-expanded="false">
+    <article class="ing" id="ing-copper" data-tags="mask" style="--c:#b0652a;--bg:#f8ede3" aria-expanded="false">
       <button class="ing-head" aria-controls="ing-copper-body">
         <span class="ing-dot">🧬</span>
-        <span class="ing-name"><b>Blue Copper Peptide</b><small>Recovery peptide · C³ CARE</small></span>
-        <span class="ing-tags"><span class="tag">MASK</span><span class="tag">CREAM</span></span>
+        <span class="ing-name"><b>Blue Copper Peptide</b><small>Recovery peptide · Iced Green Tea Mask</small></span>
+        <span class="ing-tags"><span class="tag">MASK</span></span>
         <svg class="ing-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
       </button>
       <div class="ing-body" id="ing-copper-body"><div><div class="inner">
-        <p>Copper tripeptide-1, delivered in nanosome capsules so the soothing actives reach further into the top layers — the recovery side of the <b>C³ CARE</b> complex.</p>
-        <p>It's the peptide clinics reach for in aftercare, and the reason ABN'C sits comfortably in post-procedure routines.</p>
+        <p>Copper tripeptide-1, delivered in nanosome capsules so the soothing actives reach further into the top layers — the recovery side of the <b>C³ CARE</b> complex in the Iced Green Tea Mask.</p>
+        <p>It's the peptide clinics reach for in aftercare, and part of why the mask sits comfortably in post-procedure routines.</p>
         <div class="say"><strong>Say it like this</strong>"It's got blue copper peptide — the same kind of ingredient clinics use for after-care."</div>
       </div></div></div>
     </article>
@@ -1110,6 +1128,30 @@
     </div>
   </div>
 
+  <div class="how reveal">
+    <span class="how-kicker">HOW IT COOLS</span>
+    <h3>A comfortable cool — not an ice pack.</h3>
+    <p class="how-sub">Cold receptors, a patented extract and water do the work.</p>
+    <div class="how-grid">
+      <div class="how-step">
+        <b>01</b>
+        <h4>Stimulates cold receptors, not ice</h4>
+        <p>WS-23 activates the skin's cold receptors (TRPM8) on contact. No menthol, no alcohol — nothing evaporates on the skin's surface, so there's no sting and no tight, dried-out finish.</p>
+      </div>
+      <div class="how-step">
+        <b>02</b>
+        <h4>The cool stays after the sheet comes off</h4>
+        <p>Patented Eucommia bark (KR 10-2139328) helps flushed, heated skin return to balance. The cica gauze is self-cooling, so it's ready straight from the pack — no fridge needed.</p>
+      </div>
+      <div class="how-step">
+        <b>03</b>
+        <h4>Hydration underneath makes it soothing</h4>
+        <p>8-fold hyaluronic acid, +103.5% instant hydration. The cool comes with water — not from pulling moisture out of the skin.</p>
+      </div>
+    </div>
+    <p class="how-note">Brand internal test: cooling is felt about 30 seconds after application, and lasts around 10–20 minutes after the sheet is removed. Actual feel varies.</p>
+  </div>
+
   <div class="sp-strip reveal" aria-label="Iced Green Tea Mask selling-point visuals">
     <button class="sp-card" data-lightbox="img/abnc-sp-mask-cooling.png" data-caption="Mask 01 · Cooling in balance + calming — −11.08°C, −20.99% redness">
       <img src="img/abnc-sp-mask-cooling-thumb.png" alt="Selling point visual: cooling in balance + calming" loading="lazy">
@@ -1144,7 +1186,7 @@
       </ul>
       <div class="stat-chips"><span>−23.10% pore area</span><span>−44.3% sebum</span><span>+427.97% hydration</span></div>
       <div class="ingredients">
-        <strong>Key ingredients:</strong> <a href="#ing-whiteqm">WHITEQM™ (patent)</a> · <a href="#ing-cica">Centella Asiatica</a> · <a href="#ing-teatree">Tea Tree</a> · <a href="#ing-ha">8-Type Hyaluronic Acid</a> · <a href="#ing-copper">Blue Copper Peptide</a> · <a href="#ing-guaiazulene">Guaiazulene</a>
+        <strong>Key ingredients:</strong> <a href="#ing-whiteqm">WHITEQM™ (patent)</a> · <a href="#ing-cica">Centella Asiatica</a> · <a href="#ing-teatree">Tea Tree</a> · <a href="#ing-ha">8-Type Hyaluronic Acid</a> · <a href="#ing-guaiazulene">Guaiazulene</a>
       </div>
     </div>
   </div>
